@@ -1,5 +1,7 @@
 [English](README.md) | [日本語](README.ja.md)
 
+***This repository has moved to [CSharpTools](../../../CSharpTools).***
+
 # MDB CSV Exporter
 
 A tool to export each table in MDB files as CSV files.
